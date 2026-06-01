@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>SHAMAN — тату-студия Дениса · Москва</title>
+  <meta name="description" content="SHAMAN — авторская тату-студия в Москве. Японский стиль, реализм, перекрытие старых тату. Рейтинг 5,0 · «Хорошее место 2026»." />
+  <meta name="theme-color" content="#0B0B0B" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="SHAMAN — тату-студия Дениса" />
+  <meta property="og:description" content="Авторская татуировка: японский стиль, реализм, cover-up. Москва, у м. Нагорная." />
+  <meta property="og:url" content="https://rumiantsevivan.github.io/shaman/" />
+  <!-- TODO: og:image от клиента -->
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230B0B0B'/><text y='.92em' font-size='86' x='8' fill='%23D4A574'>✦</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body data-page="home">
+
+  <div data-include="header"></div>
+
+  <!-- HERO -->
+  <section class="home-hero" id="top">
+    <div class="home-hero__media" data-bind-style="backgroundImage:hero_image_css"></div>
+    <div class="home-hero__veil"></div>
+    <div class="home-hero__inner">
+      <span class="home-hero__crumb">Тату-студия · Москва</span>
+      <h1 class="home-hero__title"><span data-bind="name">Shaman</span></h1>
+      <p class="home-hero__tagline" data-bind="tagline">Тату-студия Дениса · Москва</p>
+      <div class="hero__trust">
+        <span class="hero__trust-rating">
+          <span class="hero__trust-star" aria-hidden="true">★</span>
+          <strong data-bind="trust.rating">—</strong>
+        </span>
+        <span class="hero__trust-sep" aria-hidden="true">·</span>
+        <span class="hero__trust-reviews">
+          <span data-bind="trust.review_count">—</span>
+          <span data-bind="trust.review_label">отзывов</span>
+        </span>
+        <span class="hero__trust-sep" aria-hidden="true">·</span>
+        <span class="hero__trust-award" data-bind="trust.award">—</span>
+      </div>
+    </div>
+    <div class="home-hero__scroll" aria-hidden="true"></div>
+  </section>
+
+  <!-- О СТУДИИ -->
+  <section class="home-section home-section--paper">
+    <div class="home-section__head">
+      <span class="home-section__crumb">О студии</span>
+      <h2 class="home-section__title">Рука<br /><em>художника</em></h2>
+      <p class="home-section__lede">
+        Каждая работа начинается с разговора и собственного эскиза.
+        Японский стиль, реализм, перекрытие старых тату — без шаблонов и потока.
+      </p>
+    </div>
+    <div class="features">
+      <article class="feature">
+        <h3 class="feature__title">Авторский эскиз</h3>
+        <p class="feature__lede">Денис рисует под каждого гостя индивидуально — никаких готовых картинок с полки.</p>
+      </article>
+      <article class="feature">
+        <h3 class="feature__title">Стерильность 100%</h3>
+        <p class="feature__lede">Одноразовые материалы, контроль на каждом этапе. Об этом пишут в каждом отзыве.</p>
+      </article>
+      <article class="feature">
+        <h3 class="feature__title">Один мастер</h3>
+        <p class="feature__lede">Не конвейер из «художников» — одна рука и один стиль от эскиза до последней линии.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ПРЕВЬЮ УСЛУГ -->
+  <section class="home-section home-section--soft">
+    <div class="home-section__head">
+      <span class="home-section__crumb">01 / Услуги</span>
+      <h2 class="home-section__title">Что мы<br /><em>набиваем</em></h2>
+      <p class="home-section__lede">
+        Стоимость зависит от размера и проработки. Точную цену называем
+        на консультации после эскиза. Полный прайс — в разделе услуг.
+      </p>
+    </div>
+    <div class="preview-services" id="servicesPreview"><!-- fill --></div>
+    <div class="preview-grid-foot">
+      <a class="btn btn--ghost-dark" href="services.html">Все услуги →</a>
+    </div>
+  </section>
+
+  <!-- МАСТЕР -->
+  <section class="home-section home-section--paper" id="master-home">
+    <div class="home-section__head">
+      <span class="home-section__crumb">02 / Мастер</span>
+      <h2 class="home-section__title">Тот, кто<br /><em>держит машинку</em></h2>
+    </div>
+    <div class="master-feature">
+      <div class="master-feature__photo">
+        <img src="img/master.jpg" alt="Денис — тату-мастер студии Shaman" loading="lazy" />
+      </div>
+      <div class="master-feature__body">
+        <h3 class="master-feature__name">Денис</h3>
+        <div class="master-feature__role">Основатель студии · единственный мастер</div>
+        <p class="master-feature__text">
+          Shaman — это один мастер. Денис ведёт каждую работу сам:
+          от первого эскиза до последней линии, без передачи «другому
+          художнику». Японский стиль, реализм и перекрытие старых тату —
+          с рейтингом 5,0 на Яндекс.Картах и в 2ГИС.
+        </p>
+        <div class="master-feature__actions">
+          <a class="btn btn--ghost-dark" href="masters.html">О мастере →</a>
+          <button class="btn btn--solid" type="button" data-modal-open="booking" data-prefill-master="Денис">Записаться</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПРЕВЬЮ РАБОТ -->
+  <section class="home-section home-section--soft">
+    <div class="home-section__head">
+      <span class="home-section__crumb">03 / Работы</span>
+      <h2 class="home-section__title">Портфолио<br /><em>в коже</em></h2>
+    </div>
+    <div class="preview-gallery" id="galleryPreview"><!-- fill --></div>
+    <div class="preview-grid-foot">
+      <a class="btn btn--ghost-dark" href="gallery.html">Смотреть все →</a>
+    </div>
+  </section>
+
+  <!-- ПРЕВЬЮ ОТЗЫВОВ -->
+  <section class="home-section home-section--paper">
+    <div class="home-section__head">
+      <span class="home-section__crumb">04 / Отзывы</span>
+      <h2 class="home-section__title">Говорят<br /><em>гости</em></h2>
+      <p class="home-section__lede">
+        Реальные отзывы с Яндекс.Карт и 2ГИС. Рейтинг 5,0 на обеих площадках.
+      </p>
+    </div>
+    <div class="reviews" id="reviewsPreview"><!-- fill --></div>
+  </section>
+
+  <!-- КОНТАКТНЫЙ БЛОК -->
+  <section class="home-section home-section--soft" id="contacts-home">
+    <div class="home-section__head">
+      <span class="home-section__crumb">05 / Контакты</span>
+      <h2 class="home-section__title">Где нас<br /><em>найти</em></h2>
+    </div>
+    <div class="home-contacts">
+      <div class="home-contacts__map" id="homeMap"><!-- iframe --></div>
+      <div class="home-contacts__info">
+        <div class="contacts-page__block">
+          <div class="contacts-page__label">Адрес</div>
+          <div class="contacts-page__value" data-bind="address">—</div>
+          <div class="contacts-page__sub" data-bind="metro">—</div>
+        </div>
+        <div class="contacts-page__block">
+          <div class="contacts-page__label">Связь</div>
+          <a class="contacts-page__phone" data-bind-attr="href:phone_tel">
+            <span data-bind="phone">—</span>
+          </a>
+        </div>
+        <div class="contacts-page__block">
+          <div class="contacts-page__label">Режим работы</div>
+          <ul class="contacts-page__hours" id="homeHoursList"><!-- fill --></ul>
+        </div>
+        <div>
+          <button class="btn btn--solid" type="button" data-modal-open="booking">Записаться</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-include="footer"></div>
+  <div data-include="modal-booking"></div>
+
+  <script src="config.js?v=2"></script>
+  <script src="include.js?v=3"></script>
+  <script src="page-fills.js?v=3"></script>
+  <script src="modal.js?v=2"></script>
+  <script src="script.js?v=1"></script>
+</body>
+</html>
